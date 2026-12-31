@@ -49,6 +49,14 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       image: 'img/pomegranate-social-card.png',
+      announcementBar: {
+        id: 'archived',
+        content:
+          'PomegranateDB is archived and no longer maintained. Use <a href="https://github.com/StasDoskalenko/NitromelonDB">NitromelonDB</a> instead (not a drop-in replacement).',
+        backgroundColor: '#fff3cd',
+        textColor: '#4d3800',
+        isCloseable: false,
+      },
       navbar: {
         title: 'PomegranateDB',
         logo: {

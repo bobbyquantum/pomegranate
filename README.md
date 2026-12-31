@@ -1,3 +1,10 @@
+> [!WARNING]
+> **PomegranateDB is archived and no longer maintained.** There will be no further releases, fixes or security updates.
+>
+> Use [**NitromelonDB**](https://github.com/StasDoskalenko/NitromelonDB) instead: a maintained fork of WatermelonDB for React Native, Expo and the web ([docs](https://stasdoskalenko.github.io/NitromelonDB/), [npm](https://www.npmjs.com/package/nitromelondb)).
+>
+> It is not a drop-in replacement. The schema, model and query APIs are different, and it needs a development build, so it does not run in Expo Go.
+
 <p align="center">
   <img src="docs-website/static/img/logo.png" alt="PomegranateDB" width="200" />
 </p>
